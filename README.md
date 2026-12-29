@@ -26,6 +26,7 @@ A curated list of awesome OpenAI Codex resources, tools, projects, and other rel
 ## Tools & Integrations
 
 - **Auto-Docstring** – *Open-source Codex tool (2021)* – Automatically generates Python docstrings for your functions using Codex. (Demonstrated as a Codex-powered script that inserts PEP 257-compliant docstrings based on code.)
+- **Codex Memory Guard** – [GitHub](https://github.com/DZRWorks/codex-memory-guard) – Tracks RAM use across Codex Desktop sessions and can trim idle MCP working sets on Windows without closing chats.
 - **Codex-README Generator** – [GitHub: tom-doerr/codex-readme](https://github.com/tom-doerr/codex-readme) – CLI tool that uses OpenAI Codex to generate and update README documentation for your projects, automating the creation of project docs.
 - **OpenAI Codex CLI** – [GitHub: openai/codex](https://github.com/openai/codex) – Official CLI for Codex that allows natural-language coding workflows in your terminal. You can run commands like `codex` to spin up the Codex agent locally, execute code, run tests, and iterate on tasks via prompts.
 - **OpenAI Codex VS Code Extension** – [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=openai.chatgpt) – Official extension bringing Codex into Visual Studio Code (and other VS Code-based editors). Provides a chat panel and supports delegating larger tasks to Codex in the cloud (requires an OpenAI ChatGPT Plus/Pro account).
